@@ -1,0 +1,28 @@
+name: Documentation
+description: Suggest a fix or improvement to the docs.
+labels: ["documentation", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Found something in the docs that is wrong, confusing, or missing? Tell us where and what.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: A link to the docs page, or the path under docs.lirovo.ai.
+      placeholder: https://docs.lirovo.ai/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+      description: Quote the part that is unclear or incorrect, and explain what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix
+      description: If you have a concrete improvement in mind, sketch it here.

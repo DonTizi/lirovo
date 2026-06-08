@@ -1,0 +1,49 @@
+name: Schema / extraction request
+description: '"Can Lirovo extract X from Y?" feeds the eval fixture library.'
+labels: ["schema-request", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when you want Lirovo to extract a new kind of structured data from a video, or when an existing schema doesn't return what you expected. These reports feed directly into our eval fixture library. The more concrete, the better.
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      description: One paragraph. The problem in your words.
+    validations:
+      required: true
+  - type: textarea
+    id: schema
+    attributes:
+      label: Schema you tried (or want)
+      description: Paste the JSON Schema / Zod / natural-language description.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: video-sample
+    attributes:
+      label: Video sample
+      description: |
+        A public URL (YouTube / Vimeo / etc.) of a representative video, OR a description of the video type if you can't share one. Short clips (< 5 min) are most useful for fixtures.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-output
+    attributes:
+      label: Expected output
+      description: What should Lirovo return for this video + schema combination?
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: actual-output
+    attributes:
+      label: Actual output (if you tried it)
+      description: Leave blank if this is a new use case you haven't run yet.
+      render: json
+  - type: input
+    id: trace-id
+    attributes:
+      label: Trace ID (if you ran an extraction)

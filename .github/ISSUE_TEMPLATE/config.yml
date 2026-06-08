@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/DonTizi/lirovo/security/advisories/new
+    about: Report security issues privately, not as public issues.
+  - name: Documentation
+    url: https://docs.lirovo.ai
+    about: Browse the full API reference, guides, and architecture before opening a how-do-I question.
+  - name: Email support
+    url: mailto:support@lirovo.ai
+    about: Account, billing, or anything you would rather not discuss in public.

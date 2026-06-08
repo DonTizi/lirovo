@@ -1,0 +1,45 @@
+name: Feature request
+description: Propose a new capability or improvement.
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests should describe a problem first, a solution second.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Who is hitting it, how often, and what's the cost of not solving it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Sketch the API / UX / behavior. Don't over-specify implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What else did you think about and why isn't it the answer?
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Which surface(s)?
+      multiple: true
+      options:
+        - Developer API
+        - MCP server
+        - Consumer App
+        - SDK (TypeScript)
+        - SDK (Python)
+        - Engine / pipeline
+        - Docs
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Links, prior art, screenshots.
